@@ -6,7 +6,6 @@ I work on microcontroller-based systems, firmware development, and hardware–so
 
 My engineering interests include bare-metal firmware, embedded driver development, ARM Cortex-M architecture, sensor integration, and connected embedded systems.
 
-
 ## 🚀 About Me
 
 I'm an Embedded Engineer focused on developing reliable firmware and understanding the interaction between software and hardware.
