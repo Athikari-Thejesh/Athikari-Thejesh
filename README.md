@@ -10,6 +10,7 @@ My engineering interests include bare-metal firmware, embedded driver developmen
 
 I'm an Embedded Engineer focused on developing reliable firmware and understanding the interaction between software and hardware.
 
+
 - **Firmware Development:** Embedded C, modular firmware design, and low-level programming.
 - **Microcontroller Architecture:** STM32, ARM Cortex-M, ESP32, and peripheral-level development, Driver development, HAL programming .
 - **Real-Time Systems:** System tick configuration, interrupt handling, task scheduling concepts, and context switching.
